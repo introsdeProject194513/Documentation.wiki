@@ -6,6 +6,8 @@ The API-led approach usually divides the APIs into three main categories:
 2. **Process APIs** – APIs that interact with the other two layers and act as an orchestrator. Here is where the business logic is developed.
 3. **Experience APIs** – Purpose-built, are the means by which data can be reconfigured and tailored to the needs of the specific customer. These APIs can change quite often. Interact only with the Process APIs.
 
+To compare the API-Led connectivity to the typical SOA Architecture, we can say that the User Interface can be mapped to the Experience APIs plus the external client application/system, whereas both Process-Centric Services and Business Logic Services are merged into the Process APIs. The System APIs take care of the Data Sources part, acting either as Adapting Services and as Local Database Services.
+
 The picture below shows how the different components of this project fall under the aforementioned categories. As can be seen, the System APIs act as an abstraction layer between the orchestrator and the other systems depicted under their layer. On the other hand, external applications or systems that want to consume services exposed by our components have to interact with their own specific Experience API.
 
 ![API-led connectivity](https://github.com/introsdeProject194513/Documentation/blob/master/img/IntroSDE_project.png)
