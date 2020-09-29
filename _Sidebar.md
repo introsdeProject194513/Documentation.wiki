@@ -1,2 +1,2 @@
 * [[Introduction|Introduction]]
-* * Domain
+* * [[Domain|Domain]]
