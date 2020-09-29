@@ -10,6 +10,7 @@ To compare the API-Led connectivity to the typical SOA Architecture, we can say 
 
 The picture below shows how the different components of this project fall under the aforementioned categories. As can be seen, the System APIs act as an abstraction layer between the orchestrator and the other systems depicted under their layer. On the other hand, external applications or systems that want to consume services exposed by our components have to interact with their own specific Experience API.
 
+
 ![API-led connectivity](https://github.com/introsdeProject194513/Documentation/blob/master/img/IntroSDE_project.png)
 
 [¹] https://blogs.mulesoft.com/dev/api-dev/what-is-api-led-connectivity/
