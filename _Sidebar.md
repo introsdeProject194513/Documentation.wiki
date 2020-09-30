@@ -5,5 +5,7 @@
 * Phase 2: design
 * * [[ER Diagram|ER-Diagram]]
 * * [[Software Architecture|Software-Architecture]]
+* * [[Mock ups|Mock-ups]]
 * Phase 3: implementation
 * * [[Development tools|Development-tools]]
+* * [[Documentation|Documentation]]
