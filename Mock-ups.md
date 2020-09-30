@@ -1,4 +1,4 @@
 The implememntation of each API written in Mulesoft begin with the creation of the API specification by the means of a [RAML](https://raml.org/) file. In this way the code is self-documenting and, moreover, it can be mocked and given to third-party developer to start their work and so parallelizing the two developments.  
 The documentation for this APIs can be consulted on the[[Anypoint platform public portal|https://anypoint.mulesoft.com/exchange/portals/none-7519/]] and freely available. 
 
-To create the NHS Web Service I started from the writing of the WSDL file, that can be found on [Heroku|https://introsde-nhr-ws.herokuapp.com/ws/queryPatient.wsdl]
+To create the NHS Web Service I started from the writing of the WSDL file, that can be found on [Heroku](https://introsde-nhr-ws.herokuapp.com/ws/queryPatient.wsdl)
