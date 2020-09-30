@@ -4,7 +4,7 @@ The repositories can be found at the following url: https://github.com/introsdeP
 
 * [[GP's EHR system|https://github.com/introsdeProject194513/introsde_project_dfr]]
 * [[NHS SOAP Web Services|https://github.com/introsdeProject194513/introsde_project_ws_nhs]]
-* [[API Orchestrator|]]
+* [[API Orchestrator|https://github.com/introsdeProject194513/introsde_ehr-p-api]]
 * [[APIs for interacting with the GP' EHR|https://github.com/introsdeProject194513/introsde_ehr-s-api]]
 * [[APIs for querying the NHS WS|https://github.com/introsdeProject194513/introsde_nhs-s-api]]
 * [[APIs for querying the OpenFDA|https://github.com/introsdeProject194513/introsde_fda-s-api]]
