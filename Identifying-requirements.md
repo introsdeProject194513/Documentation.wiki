@@ -1,0 +1,1 @@
+The following step, after the definition of the domain, is to identify a scenario that well suits the requirements, which are to create different independent and reusable services, that cover all the different parts of a SOA architecture and to orchestrate them to achieve a goal. 
