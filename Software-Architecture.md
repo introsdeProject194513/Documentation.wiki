@@ -3,7 +3,7 @@ The software architecture follows the principles declared by the [[API-Led conne
 The API-led approach usually divides the APIs into three main categories:
 
 1. **System APIs** – these usually access the core systems of record and provide a means of insulating the user from the complexity or any changes to the underlying systems. Once built other APIs can access data without any need to learn the underlying systems and can reuse these APIs in multiple projects. They change rarely and can only interact with their own underlying system and with the Experience APIs.
-2. **Process APIs** – APIs that interact with the other two layers and act as an orchestrator. Here is where the business logic is developed.
+2. **Process APIs** – APIs that interact with the other two layers and act as an orchestrator. The business logic must be developed only in the Process APIs; the other two layers shall not implement business logic.
 3. **Experience APIs** – Purpose-built, are the means by which data can be reconfigured and tailored to the needs of the specific customer. These APIs can change quite often. Interact only with the Process APIs.
 
 To compare the API-Led connectivity to the typical SOA Architecture, we can say that the User Interface can be mapped to the Experience APIs plus the external client application/system, whereas both Process-Centric Services and Business Logic Services are merged into the Process APIs. The System APIs take care of the Data Sources part, acting either as Adapting Services and as Local Database Services.
