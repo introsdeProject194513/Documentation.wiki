@@ -1,5 +1,7 @@
 To host the code repositories I created an [organization](https://github.com/introsdeProject194513) on the Github platform.
-The repositories can be found broswing at https://github.com/introsdeProject194513 or listed below:
+
+The repositories can be found at the following url: https://github.com/introsdeProject194513 or listed below:
+
 * [[GP's EHR system|https://github.com/introsdeProject194513/introsde_project_dfr]]
 * [[NHS SOAP Web Services|https://github.com/introsdeProject194513/introsde_project_ws_nhs]]
 * [[API Orchestrator|]]
