@@ -9,4 +9,3 @@
 * Phase 3: implementation
 * * [[Development tools|Development-tools]]
 * * [[Code repository|Code-repository]]
-* * [[Documentation|Documentation]]
